@@ -1,0 +1,21 @@
+
+API: stands for "Application Programming Interface".
+
+
+What is RESTapi?
+-> REST(Representational State Transfer). API that use REST architectural style, 
+   using HTTP methods (such as get, post, put, delete) to interect with client and resources like data, internal functionality.
+
+
+REST API workflow:
+
+1.client request: a client send http request to the server with specifying resource and an action such as GET, POST, PUT, DEL.
+
+2.server processing: the serer receives the http request, process it based on the specified resource and action, and retrives or modifies data.
+
+3.server response: the server sends back the http response to the client with requested data, an error message, and conformation of action.
+
+
+
+
+
